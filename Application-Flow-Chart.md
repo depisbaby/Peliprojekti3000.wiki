@@ -8,5 +8,4 @@
 
 4. The players wait inside a lobby until each connected player has pressed the ready button. If the game is already running, handle the reconnection.
 
-5. The game starts.
 
