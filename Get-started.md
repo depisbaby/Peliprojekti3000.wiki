@@ -9,13 +9,13 @@ Any state based thing that should be accessible by the clients (such as the posi
 ### SendSimpleEventClientRpc(string tag)
 Inside GameManager.cs there is a public method SendSimpleEventClientRpc(). This allows for server to send simple events to the clients. Feel free to use!
 
-`[ClientRpc] public void SendSimpleEventClientRpc(string tag)
-{
-    switch (tag)
-    {
-        case "gamestart":
-            Lobby.Instance.CloseUI();
-            return;
-        default: return;
-    }
-}`
+`[ClientRpc] public void SendSimpleEventClientRpc(string tag)`
+`{`
+    `switch (tag)`
+    `{`
+        `case "gamestart":`
+            `Lobby.Instance.CloseUI();`
+            `return;`
+        `default: return;`
+    `}`
+`}`
