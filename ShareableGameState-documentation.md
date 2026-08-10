@@ -1,15 +1,15 @@
 **ShareableGameState **
 
 public int turnNumber
-   turn number. relevant later
+#    turn number. relevant later
 
 public BoardTile[,] map
-   tiles of the map. See \Peliprojekti3000\Documentation\tiling_diagram.png for visualisation of their arrangement
+#    tiles of the map. See \Peliprojekti3000\Documentation\tiling_diagram.png for visualisation of their arrangement
 
 methods:
 
 public void createMap(int Xsize, int Ysize) 
-   create a map of size Xsize, Ysize
+#    create a map of size Xsize, Ysize
 
 public List<BoardTile> GetAdjacentTiles(Vector2Int position)
    retruns adjacent tiles to the tile at given pos. Only returns existing tiles \Peliprojekti3000\Documentation\tiling_diagram.png for tiling reference
