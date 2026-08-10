@@ -1,8 +1,8 @@
 # ShareableGameState
  
-    A large portion, if not all, of the game state is tracked as a "SharableGameState" struct.
+   A large portion, if not all, of the game state is tracked as a "SharableGameState" struct.
    Things such as player unit positions, unit combat values, tile statuses, turn number etc. are all tracked here.
-    The the game state can be synced by calling SyncSharableGameState().
+   The the game state can be synced by calling SyncSharableGameState().
 
 ## variables:
 
