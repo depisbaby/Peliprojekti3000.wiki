@@ -1,4 +1,10 @@
-# **ShareableGameState **
+# ShareableGameState
+ 
+    A large portion, if not all, of the game state is tracked as a "SharableGameState" struct.
+   Things such as player unit positions, unit combat values, tile statuses, turn number etc. are all tracked here.
+    The the game state can be synced by calling SyncSharableGameState().
+
+## variables:
 
 ### public int turnNumber
 turn number. relevant later
@@ -21,6 +27,10 @@ create a map of size Xsize, Ysize
    convert from an integer position on the map to a corresponding vector2 position according to \Peliprojekti3000\Documentation\tiling_diagram.png
 
 # **BoardTile**
+
+a single tile of the gameboard
+
+## variables:
 
 ### public int type;
    tile type of this type. relevant later
